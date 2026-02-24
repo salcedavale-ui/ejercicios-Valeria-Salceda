@@ -1,5 +1,5 @@
 import math
-class Ejerciio_1():
+class Ejercicio_1():
     def __init__(self):
         self.a = 0
         self.b = 0
@@ -14,5 +14,6 @@ class Ejerciio_1():
     def calcularX(self):
        self.x = math.sqrt((self.b-self.a**2)) / (self.c)
 
-    def mostrarResultado(x):
-        print("x= ",self.x)
+    def mostrarResultado(self):
+        print ("x: ", self.x)
+        
